@@ -1,0 +1,89 @@
+@font-face {
+    font-family: Outfit;
+    src: url(../fonts/Outfit.ttf);
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+    color: hsl(0 0% 100%);
+    font-family:Outfit;
+}
+
+body{
+    background-color: hsl(217, 54%, 11%);
+}
+
+section.intro{
+    background-color: hsl(216, 50%, 16%) ;
+    padding: 2.5rem;
+    width: 32rem;
+    margin: 6rem auto 0;
+    border-radius: 1.5rem
+}
+
+div.intro img.equil{
+   width: 100%;
+   border-radius: 10px;
+}
+
+div.intro h2{
+    font-weight: 600;
+    font-size: 1.9rem;
+    margin: 1.5rem 0 0;
+}
+
+div.intro p{
+    font-weight: 300;
+    font-size:1.6rem;
+    margin:1rem 0 0;
+    color: hsl(215, 51%, 70%);
+    padding: 0 0 1rem 0;
+}
+
+div.body span.ETH{
+    color: hsl(178, 100%, 50%);
+    font-size: 1.4rem;
+}
+
+
+div.body span.days{
+    color:hsl(215, 51%, 70%) ;
+    font-size:1.4rem ;
+}
+
+
+div.body table{
+    width: 100%;
+}
+
+hr{
+    margin: 2rem 0 0;
+     background-color: hsl(215, 32%, 27%); 
+    border: none;
+    height: 1.5px;
+}
+
+img.avatar{
+    width: 3rem;
+    border:   1px solid hsl(0 0% 100%);
+    margin: 1rem 1rem 0 ;
+    border-radius: 50%;
+}
+
+
+div.end{
+    display: flex;
+    align-items: center;
+}
+
+div.end span{
+    font-size:1.5rem ;
+}
+
+div.end span.span1{
+    color:hsl(215, 51%, 70%) ;
+}
